@@ -1,3 +1,5 @@
+import OrderButton from './OrderButton.jsx'
+
 export default function Hero() {
   return (
     <header className="hero" id="top">
@@ -15,8 +17,7 @@ export default function Hero() {
               chewiest boba on the South Shore.
             </p>
             <div className="hero-ctas">
-              {/* TODO: replace href with real order link once live */}
-              <a href="#order" className="btn btn-pink">Order Now</a>
+              <OrderButton className="btn btn-pink">Order Now</OrderButton>
               <a href="#menu" className="btn btn-yellow">See the Menu</a>
             </div>
           </div>
@@ -24,7 +25,7 @@ export default function Hero() {
           {/* ---- right: large photo ---- */}
           <div className="hero-right">
             <img
-              src="/assets/chicken.gif"
+              src="./assets/chicken.gif"
               alt="Delicious fried chicken and bubble tea from Vivi x MD"
               className="hero-photo"
               loading="eager"

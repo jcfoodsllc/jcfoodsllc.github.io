@@ -1,30 +1,8 @@
 {
   "permissions": {
     "allow": [
-      "Bash(rtk ls *)",
-      "WebSearch",
-      "Bash(curl -sSL --max-time 30 -A \"Mozilla/5.0 \\(Macintosh; Intel Mac OS X 10_15_7\\) AppleWebKit/537.36 \\(KHTML, like Gecko\\) Chrome/120.0 Safari/537.36\" https://www.big-jerk.com/ -i)",
-      "WebFetch(domain:vivibubbletea.com)",
-      "WebFetch(domain:www.big-jerk.com)",
-      "WebFetch(domain:www.vivibubbletea.com.sg)",
-      "Bash(python3 - /Users/ivyho/.claude/projects/-Users-ivyho-free-claude-vivi/eeeab582-45a8-45e6-a4b8-3f009a41ed0a/tool-results/ba4gqa7gc.txt)",
-      "Bash(python3 *)",
-      "Bash(curl -sS --max-time 40 https://framerusercontent.com/sites/3GCQVAW0neN1vsKygw7YQM/script_main.BJoamnLg.mjs -o /dev/null -w '%{http_code} %{size_download}\\\\n')",
-      "Bash(curl -sS --max-time 40 https://framerusercontent.com/sites/3GCQVAW0neN1vsKygw7YQM/script_main.BJoamnLg.mjs)",
-      "Bash(grep -o 'ticker[^\"]\\\\{0,120\\\\}')",
-      "Bash(grep -o '0[0-9] [A-Za-z &]\\\\{3,24\\\\}' /Users/ivyho/.claude/projects/-Users-ivyho-free-claude-vivi/eeeab582-45a8-45e6-a4b8-3f009a41ed0a/tool-results/ba4gqa7gc.txt)",
-      "Bash(rtk read *)",
-      "Bash(rtk wc *)",
-      "Bash(npm --version)",
-      "Bash(mkdir -p public/assets src/components src/data)",
-      "Bash(cp 1000035738.JPG public/assets/menu-photo-1.jpg)",
-      "Bash(cp 1000035739.JPG public/assets/menu-photo-2.jpg)",
-      "Bash(npm install *)",
       "Bash(npm run *)",
-      "Bash(mkdir -p /Users/ivyho/free-claude/vivi/public/assets)",
-      "Bash(cp /Users/ivyho/free-claude/vivi/vivi_logo.png /Users/ivyho/free-claude/vivi/public/assets/vivi_logo.png)",
-      "Bash(cp /Users/ivyho/free-claude/vivi/md_logo.png /Users/ivyho/free-claude/vivi/public/assets/md_logo.png)",
-      "Bash(npx vite *)"
+      "Bash(rtk grep *)"
     ]
   }
 }

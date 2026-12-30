@@ -1,8 +1,5 @@
-// TODO: swap placeholder address/map for the real storefront location.
-// Map embed points at Rockland, MA until the exact address is confirmed.
 const MAP_EMBED_URL =
-  'https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2957.488903561606!2d-70.9025983!3d42.1612227!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89e49e0921e992a3%3A0xfda40b48c3cdf460!2s936%20Hingham%20St%2C%20Rockland%2C%20MA%2002370!5e0!3m2!1sen!2sus!4v1798615381385!5m2!1sen!2sus'
-
+  'https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d188981.61567477116!2d-71.19295474515803!3d42.260637423195355!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89e49f87040086ff%3A0xf70fc09c144c9e8!2sMD%20Fried%20Chicken%20%26%20Vivi%20Bubble%20Tea!5e0!3m2!1sen!2sus!4v1798643312249!5m2!1sen!2sus'
 export default function Visit() {
   return (
     <section className="section" id="visit">
@@ -28,7 +25,7 @@ export default function Visit() {
             <div className="visit-body">
               <h3>The Spot</h3>
               <p>
-                Pink and yellow, corner of the neighborhood, smell of fried chicken from the parking lot. You’ll know it.
+                Pink and yellow, smell of fried chicken from the parking lot. You’ll know it.
               </p>
             </div>
           </div>

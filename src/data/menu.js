@@ -1,8 +1,3 @@
-// Real menu for Vivi × MD — Vivi Bubble Tea & MD Fried Chicken.
-// No pricing here — each item shows a photo placeholder until photos land.
-// Descriptor pills (non-dairy, caffeine-free, dairy-free, combo, etc.) are
-// listed per item via `pills`.
-
 export const mdMenu = [
   {
     group: 'Combo Meals',
@@ -112,15 +107,15 @@ export const viviMenu = [
     group: 'Special Signatures',
     tag: 'house favorites',
     items: [
-      { name: 'Vivi Signature Fruit Tea', desc: 'Orange and apple.', pills: ['Highly Recommended'] },
-      { name: 'Blue Galaxy', desc: 'Butterfly pea flower tea.' },
+      { name: 'Vivi Signature Fruit Tea', desc: 'Explosion of orange and apple in a refreshing drink', pills: ['Highly Recommended'] },
+      { name: 'Blue Galaxy', desc: 'Butterfly pea flower tea gives this drink a beautiful blue and purple hue' },
       { name: 'Passion Fruit QQ' },
-      { name: '3Q Milk Tea', desc: 'Pudding, boba, and herbal jelly.', pills: ['Highly Recommended'] },
+      { name: '3Q Milk Tea', desc: 'The 3 necessities: pudding, boba, and herbal jelly', pills: ['Highly Recommended'] },
       { name: 'Coffee Jelly Bubble Milk Tea' },
-      { name: 'Mango Sago', desc: 'Coconut and grapefruit.', pills: ['Highly Recommended'] },
+      { name: 'Mango Sago', desc: 'Coconut, mango, and grapefruit had a baby', pills: ['Highly Recommended'] },
       { name: 'Peach Aloe Fruit Tea' },
-      { name: 'Flaming Brown Sugar Tapioca', pills: ['Milk or Milk Tea', 'Highly Recommended'] },
-      { name: 'Oreo Crème Brûlée', pills: ['Milk or Milk Tea'] },
+      { name: 'Flaming Brown Sugar Tapioca', desc: 'Unspeakable wonder, you must try', pills: ['Milk or Milk Tea', 'Highly Recommended'] },
+      { name: 'Oreo Crème Brûlée', desc: 'Definitely for the cookie monster', pills: ['Milk or Milk Tea'] },
     ],
   },
   {
@@ -179,8 +174,20 @@ export const viviMenu = [
 export const promos = [
   'GRAND OPENING SOON',
   'BUY A SANDO, GET A $1 OFF ANY BOBA',
-  'BROWN SUGAR BOBA WEEK — 25% OFF',
+  'SOFT OPENING JAN 1ST',
   'STUDENT MONDAYS — 10% OFF',
   'THE COMBO DEAL: FRIES + TEA, ONE PRICE',
   'FREE TOPPINGS ON YOUR BIRTHDAY',
 ]
+
+export const order_button_msg = [
+  'Online ordering is not available at this time.',
+  'Please look forward to our soft opening on January 1st, 2027!',
+]
+
+/* When true, Order Now buttons link to the real ordering page.
+   When false, they open the dialog above instead. */
+export const online_order_active = false
+
+// TODO: replace with the real online ordering URL once live
+export const order_url = '#'

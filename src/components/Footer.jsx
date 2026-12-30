@@ -5,10 +5,10 @@ export default function Footer() {
         <div className="footer-grid">
           <div>
             <div className="footer-logo">
-              <span className="pink">Vivi</span> × <span className="yellow">MD</span>
+              <span className="yellow">MD</span> × <span className="pink">Vivi</span>
             </div>
             <p>
-              Vivi Bubble Tea® × MD Fried Chicken® — a double-franchise
+              MD Fried Chicken® & Vivi Bubble Tea® — a double-franchise
               family restaurant in Rockland, Massachusetts.
             </p>
           </div>
@@ -38,7 +38,7 @@ export default function Footer() {
         </div>
 
         <div className="footer-bottom">
-          <span>© 2026 Vivi × MD Rockland. All rights reserved.</span>
+          <span>© 2026 Vivi Tea and Md Chicken. All rights reserved.</span>
           <span>
             Vivi Bubble Tea® and MD Fried Chicken® are trademarks of their
             respective owners.
