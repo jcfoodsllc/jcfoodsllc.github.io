@@ -7,7 +7,7 @@ export default function Nav() {
 
   // On subpages the #anchors don't exist — send users back to the section
   // on the homepage instead.
-  const home = (anchor) => (onHome ? anchor : `/#${anchor}`)
+  const home = (anchor) => (onHome ? `#${anchor}` : `/#${anchor}`)
 
   return (
     <nav className="nav">
@@ -15,7 +15,7 @@ export default function Nav() {
         <a
           href={onHome ? '#top' : '/'}
           className="nav-logo"
-          aria-label="Vivi x MD home"
+          aria-label="MD x Vivi home"
         >
           <img src="./assets/md_logo.png" alt="MD Fried Chicken logo" className="logo-badge badge-yellow" />
           <span className="hero-x">×</span>

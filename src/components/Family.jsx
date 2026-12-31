@@ -46,7 +46,7 @@ export default function Family() {
         </div>
         <div className="family-grid">
           {CARDS.map((c) => (
-            <article className="family-card" key={c.title}>
+            <article className="family-card" key={c.name}>
               <div className="pic" role="img" aria-label={c.name}>
                 <img src={c.pic} alt={c.emoji}/>
               </div>
