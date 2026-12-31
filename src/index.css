@@ -630,12 +630,91 @@ a {
 .menu-pill.pink { background: var(--pink-tint); color: var(--pink-deep); }
 .menu-pill.yellow { background: var(--yellow); color: var(--ink); }
 
-/* real menu photos — full-width stack */
+/* real menu photos — full-width stack, clickable menu links */
 .menu-photos {
   display: flex;
   flex-direction: column;
   gap: 28px;
   margin-top: 44px;
+}
+
+.menu-photos figure {
+  transition: transform 0.15s ease;
+}
+.menu-photos figure:hover { transform: translateY(-6px) rotate(-1deg); }
+
+.menu-photo-link a {
+  position: relative;
+  display: block;
+  cursor: pointer;
+}
+
+.menu-photo-link a:focus-visible {
+  outline: 4px solid var(--pink);
+  outline-offset: 4px;
+  transform: rotate(-2deg);
+  transition: transform 0.12s ease, box-shadow 0.12s ease;
+}
+
+/* "See Full Menu" sticker — the visual hint that the photo is a button */
+.menu-photo-go {
+  position: absolute;
+  right: 18px;
+  bottom: 18px;
+  background: var(--yellow);
+  color: var(--ink);
+  border: 3px solid var(--ink);
+  border-radius: 999px;
+  padding: 10px 20px;
+  font-family: var(--font-display);
+  font-size: 0.95rem;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  box-shadow: 4px 4px 0 var(--ink);
+  transform: rotate(-2deg);
+  transition: transform 0.12s ease, box-shadow 0.12s ease;
+  pointer-events: none;
+}
+
+.menu-photos figure:nth-child(3) .menu-photo-go {
+  background: var(--pink);
+  color: var(--white);
+  transform: rotate(2deg);
+}
+
+.menu-photo-link a:hover .menu-photo-go {
+  transform: translate(2px, 2px) rotate(0deg);
+  box-shadow: 2px 2px 0 var(--ink);
+}
+
+.menu-photo-link a:hover img {
+  filter: brightness(1.04) saturate(1.05);
+}
+
+/* back link on the /chicken and /tea pages */
+.menu-back {
+  text-align: center;
+  margin-top: 10px;
+}
+
+.menu-back a {
+  display: inline-block;
+  font-family: var(--font-display);
+  font-size: 1.05rem;
+  text-transform: uppercase;
+  text-decoration: none;
+  padding: 12px 26px;
+  border: var(--border-chunky);
+  border-radius: 999px;
+  background: var(--white);
+  box-shadow: 6px 6px 0 var(--ink);
+  transition: transform 0.12s ease, box-shadow 0.12s ease;
+}
+
+.menu-back a:hover {
+  transform: translate(3px, 3px);
+  box-shadow: 3px 3px 0 var(--ink);
+  background: var(--yellow-tint);
 }
 
 .menu-photos figure {
@@ -684,7 +763,7 @@ a {
 
 .family-grid {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: repeat(4, 1fr);
   gap: 26px;
 }
 
@@ -701,7 +780,7 @@ a {
 
 .family-card:hover { transform: translateY(-6px) rotate(-1deg); }
 
-.family-card .avatar {
+.family-card .pic {
   width: 96px;
   height: 96px;
   margin: 0 auto 18px;
@@ -711,11 +790,13 @@ a {
   align-items: center;
   justify-content: center;
   font-size: 2.8rem;
+  object-fit: contain;
+  overflow: hidden;
 }
 
-.family-card:nth-child(1) .avatar { background: var(--yellow); }
-.family-card:nth-child(2) .avatar { background: var(--pink-tint); }
-.family-card:nth-child(3) .avatar { background: var(--yellow-hot); }
+.family-card:nth-child(1) .pic { background: var(--yellow); }
+.family-card:nth-child(2) .pic { background: var(--pink-tint); }
+.family-card:nth-child(3) .pic { background: var(--yellow-hot); }
 
 .family-card .role {
   font-weight: 900;

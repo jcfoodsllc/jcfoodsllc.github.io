@@ -1,24 +1,35 @@
 const CARDS = [
   {
-    role: 'The Original · MD Fried Chicken',
+    role: 'The OG Dreamer',
     emoji: '🍗',
-    title: 'Big Crunch Energy',
+    name: 'Cody',
+    pic: './assets/family/cody.jpg',
     blurb:
-      'Runs the fryer like a conductor runs an orchestra. Has never said "it needs more salt" about anything.',
+      "Creating an eclectic, hip third-space on the South Shore has always been his dream. That and endless buckets of fried chicken.",
   },
   {
-    role: 'The Sweet One · Vivi Bubble Tea',
+    role: 'The Sweet One',
     emoji: '🧋',
-    title: 'Ms. Chew',
+    name: 'Miss Monique',
+    pic: './assets/family/monique.jpg',
     blurb:
-      'Shakes every cup like it owes her money. Can build you a 50% sugar, 70% ice, extra pudding dream on the first try.',
+      "Shakes every cup like it owes her money but loves everyone like they are her children. Stop in and say hi!",
   },
   {
-    role: 'The Best of Both',
+    role: 'The Backbone',
     emoji: '🤝',
-    title: 'The Combo',
+    name: 'Jonathan',
+    pic: './assets/family/jonathan.jpg',
     blurb:
-      'Not a person. A destiny. Sando in one hand, boba in the other, nobody in between. This is the whole business model.',
+      'Our resident cool guy but he has the sweetest smile. This master in the kitchen has got you covered.',
+  },
+  {
+    role: 'The Daughter',
+    emoji: '🧋',
+    name: 'Vivi',
+    pic: './assets/family/ivy.jpg',
+    blurb:
+      'She made this website! Her favorites are the popcorn chicken and kumquat tea.',
   },
 ]
 
@@ -28,7 +39,7 @@ export default function Family() {
       <div className="wrap">
         <div className="section-head">
           <span className="sticker pink">The Family</span>
-          <h2>Two Brands. One Big Family.</h2>
+          <h2>Two Brands.<br/>One Big Family.</h2>
           <p>
             Same counter. Same crew. Two legendary menus.
           </p>
@@ -36,19 +47,15 @@ export default function Family() {
         <div className="family-grid">
           {CARDS.map((c) => (
             <article className="family-card" key={c.title}>
-              <div className="avatar" role="img" aria-label={c.title}>
-                {c.emoji}
+              <div className="pic" role="img" aria-label={c.name}>
+                <img src={c.pic} alt={c.emoji}/>
               </div>
               <div className="role">{c.role}</div>
-              <h3>{c.title}</h3>
+              <h3>{c.name}</h3>
               <p>{c.blurb}</p>
             </article>
           ))}
         </div>
-        <p className="family-disclaimer">
-          *Meet the real crew when we open — these cards are placeholders
-          with placeholder energy. The chicken and the tea, however, are extremely real.
-        </p>
       </div>
     </section>
   )

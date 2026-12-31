@@ -1,27 +1,12 @@
-import Nav from './components/Nav.jsx'
-import Marquee from './components/Marquee.jsx'
-import Hero from './components/Hero.jsx'
-import Menu from './components/Menu.jsx'
-import Family from './components/Family.jsx'
-import Visit from './components/Visit.jsx'
-import Order from './components/Order.jsx'
-import Footer from './components/Footer.jsx'
+import Home from './pages/Home.jsx'
+import ChickenMenu from './components/ChickenMenu.jsx'
+import TeaMenu from './components/TeaMenu.jsx'
+import { useRoute } from './router.js'
 
 export default function App() {
-  return (
-    <>
-      <Nav />
-        <Marquee />
-      <main>
-        <Hero />
-        <div className="awning" aria-hidden="true" />
-        <Menu />
-        <Family />
-        <Visit />
-        <Marquee />
-        <Order />
-      </main>
-      <Footer />
-    </>
-  )
+  const path = useRoute()
+
+  if (path === '/chicken' || path === '/chicken/') return <ChickenMenu />
+  if (path === '/tea' || path === '/tea/') return <TeaMenu />
+  return <Home />
 }

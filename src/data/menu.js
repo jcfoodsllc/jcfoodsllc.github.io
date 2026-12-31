@@ -75,7 +75,7 @@ export const mdMenu = [
     tag: 'sides',
     items: [
       { name: 'Tteokbokki' },
-      { name: 'Kimchi Fried Rice' },
+      { name: 'Kimchi Fried Rice', pills: ['Highly Recommended'] },
       { name: "Samyang's Spicy Noodle" },
       { name: 'Chicken Pancake Roll' },
       { name: 'Shrimp Tempura Pancake Roll' },
@@ -112,7 +112,7 @@ export const viviMenu = [
       { name: 'Passion Fruit QQ' },
       { name: '3Q Milk Tea', desc: 'The 3 necessities: pudding, boba, and herbal jelly', pills: ['Highly Recommended'] },
       { name: 'Coffee Jelly Bubble Milk Tea' },
-      { name: 'Mango Sago', desc: 'Coconut, mango, and grapefruit had a baby', pills: ['Highly Recommended'] },
+      { name: 'Mango Sago w/ Coconut & Grapefuit', desc: 'Coconut, mango, and grapefruit had a baby', pills: ['Highly Recommended'] },
       { name: 'Peach Aloe Fruit Tea' },
       { name: 'Flaming Brown Sugar Tapioca', desc: 'Unspeakable wonder, you must try', pills: ['Milk or Milk Tea', 'Highly Recommended'] },
       { name: 'Oreo Crème Brûlée', desc: 'Definitely for the cookie monster', pills: ['Milk or Milk Tea'] },
@@ -173,10 +173,7 @@ export const viviMenu = [
 
 export const promos = [
   'GRAND OPENING SOON',
-  'BUY A SANDO, GET A $1 OFF ANY BOBA',
   'SOFT OPENING JAN 1ST',
-  'STUDENT MONDAYS — 10% OFF',
-  'THE COMBO DEAL: FRIES + TEA, ONE PRICE',
   'FREE TOPPINGS ON YOUR BIRTHDAY',
 ]
 
