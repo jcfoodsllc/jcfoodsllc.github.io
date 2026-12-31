@@ -1,10 +1,9 @@
-# Vivi × MD — Rockland, MA
+#  MD × Vivi — Rockland, MA
 
 Static single-page React site for the Vivi Bubble Tea × MD Fried Chicken
 double-franchise restaurant in Rockland, Massachusetts.
 
-Design vibe follows big-jerk.com: one long-scroll page, chunky poster type,
-a scrolling promo marquee, big "family" cards, and huge navigable sections.
+One long-scroll page, chunky poster type, a scrolling promo marquee, big "family" cards, and huge navigable sections
 
 ## Run it
 
@@ -13,6 +12,7 @@ npm install
 npm run dev      # local dev server
 npm run build    # production build → dist/
 npm run preview  # preview the production build
+npm run deploy   # deploy to live branch
 ```
 
 ## Section map
@@ -21,7 +21,7 @@ npm run preview  # preview the production build
 
 ## Placeholders to replace before launch
 
-- [ ] Order Now link (`src/components/Order.jsx` + nav)
+- [ ] Order Now link (`src/data/menu.js`)
 - [ ] Real storefront photo (`src/components/Visit.jsx`)
 - [ ] Street address (Visit + Footer)
 - [ ] Final phone / email
