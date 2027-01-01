@@ -4,7 +4,7 @@ export const mdMenu = [
     tag: 'combos',
     note: 'All combos include French fries + soda or iced tea.',
     items: [
-      { name: '5 pc Wings Combo', pic: '炸雞翅套餐.png'},
+      { name: '5 pc Wings Combo', pic: '炸雞翅套餐.png', pills: ['Highly Recommended']},
       { name: '5 pc Chicken Combo', pic: '獨享炸雞餐盒.png'},
       { name: '3 pc Tenders Combo', pic: '雞柳條餐盒.png'},
       { name: 'MD Chicken Sandwich', pic: '雞腿堡餐.png', pills: ['Highly Recommended']},
@@ -16,7 +16,7 @@ export const mdMenu = [
     tag: 'choose your flavor',
     note: 'Flavors: Original Olive · Soy Garlic · Swicy · Spicy · Snow Cheese',
     items: [
-      { name: 'Chicken Wings', pic: '炸雞翅.png', desc: '10 pc or 20 pc' },
+      { name: 'Chicken Wings', pic: '炸雞翅.png', desc: '10 pc or 20 pc', pills: ['Highly Recommended'] },
       { name: 'Drumsticks', pic: '炸雞腿.png', desc: '5 pc or 10 pc' },
       { name: 'Nuggets', pic: '炸雞塊.png', desc: '10 pc or 20 pc' },
       { name: 'Chicken Tenders', pic: '炸雞柳條.png', desc: '3, 6, or 10 pc — sauces included based on size: 1 / 2 / 3.' },
@@ -42,8 +42,8 @@ export const mdMenu = [
     note: 'Combo option: add fries + Coke or iced tea.',
     items: [
       { name: 'Original', pic: 'C炸雞堡.png' },
-      { name: 'Soy Garlic', pic: 'C蒜香醬油炸雞堡.png' },
-      { name: 'Sweet & Spicy', pic: 'C琥珀甜辣炸雞堡.png' },
+      { name: 'Soy Garlic', pic: 'C蒜香醬油炸雞堡.png', pills: ['Highly Recommended'] },
+      { name: 'Sweet & Spicy', pic: 'C琥珀甜辣炸雞堡.png', pills: ['Highly Recommended'] },
       { name: 'Spicy', pic: 'C秘製辣醬炸雞堡.png' },
       { name: 'Snow Cheese', pic: 'C雪花起司炸雞堡.png' },
     ],
@@ -55,7 +55,7 @@ export const mdMenu = [
     items: [
       { name: 'Original Angus', pic: 'A安格斯牛肉堡.png' },
       { name: 'Golden Angus', pic: 'A起司安格斯牛肉堡.png' },
-      { name: 'Smoky Bacon Angus', pic: 'A培根起司安格斯牛肉堡.png' },
+      { name: 'Smoky Bacon Angus', pic: 'A培根起司安格斯牛肉堡.png', pills: ['Highly Recommended'] },
       { name: 'Double Boss Angus', pic: 'A雙層起司安格斯牛肉堡.png' },
     ],
   },
@@ -76,7 +76,7 @@ export const mdMenu = [
     items: [
       { name: 'Tteokbokki', pic: '辣炒年糕.png' },
       { name: 'Kimchi Fried Rice', pic: '泡菜炒飯.png', pills: ['Highly Recommended'] },
-      { name: "Samyang's Spicy Noodle", pic: '辣雞麵.png' },
+      { name: "Samyang's Spicy Noodle", pic: '辣雞麵.png', pills: ['Highly Recommended'] },
       { name: 'Chicken Pancake Roll', pic: '炸雞捲.png' },
       { name: 'Shrimp Tempura Pancake Roll', pic: '炸蝦捲.png' },
       { name: 'Tater Tots', pic: '炸薯球.png' },

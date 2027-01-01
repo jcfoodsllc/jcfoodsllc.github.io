@@ -16,20 +16,20 @@ const CARDS = [
       "Shakes every cup like it owes her money but loves everyone like they are her children. Stop in and say hi!",
   },
   {
-    role: 'The Backbone',
-    emoji: '🤝',
-    name: 'Jonathan',
-    pic: './assets/family/jonathan.jpg',
-    blurb:
-      'Our resident cool guy but he has the sweetest smile. This master in the kitchen has got you covered.',
-  },
-  {
     role: 'The Daughter',
     emoji: '🧋',
     name: 'Vivi',
     pic: './assets/family/ivy.jpg',
     blurb:
       'She made this website! Her favorites are the popcorn chicken and kumquat tea.',
+  },
+  {
+    role: 'The Backbone',
+    emoji: '🤝',
+    name: 'Jonathan',
+    pic: './assets/family/jonathan.jpg',
+    blurb:
+      'Our resident cool guy has the sweetest smile. This master in the kitchen has got you covered.',
   },
 ]
 
