@@ -1,3 +1,27 @@
+const showPhotoOrPlaceholder= ( item, md ) => {
+  const isPhotoAvailable = item.pic && item.pic?.trim() && !item.pic.startsWith(".")
+  const path = md ? 'MDFC_menu' : 'vivi_menu'
+  return (
+    <div className={isPhotoAvailable ? "menu-item-photo-container" : ""}>
+      {
+        isPhotoAvailable ? 
+        <span className="menu-item-photo">
+          <img src={`./assets/${path}/${item.pic}`} alt="Product photo" />
+        </span>
+        :
+        <span
+          className="menu-item-photo-placeholder"
+          role="img"
+          aria-label={`${item?.name} — photo coming soon`}
+        >
+          <span className="cam" aria-hidden="true">📷</span>
+          <span>Photo Soon</span>
+        </span>
+       }
+    </div>
+  );
+}
+
 export default function MenuGroup({ group, md }) {
   return (
     <div className={`menu-group${md ? ' md' : ''}`}>
@@ -9,15 +33,7 @@ export default function MenuGroup({ group, md }) {
       <ul className="menu-items">
         {group.items.map((item) => (
           <li className="menu-item" key={item.name}>
-            {/* photo placeholder — real photos coming soon */}
-            <span
-              className="menu-item-photo"
-              role="img"
-              aria-label={`${item.name} — photo coming soon`}
-            >
-              <span className="cam" aria-hidden="true">📷</span>
-              <span>Photo Soon</span>
-            </span>
+            {showPhotoOrPlaceholder(item, md)}
             <div className="menu-item-content">
               <div className="menu-item-top">
                 <h5>{item.name}</h5>

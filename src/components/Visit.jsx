@@ -61,6 +61,7 @@ export default function Visit() {
             <div className="icon" role="img" aria-label="clock">🕐</div>
             <h4>Hours</h4>
             <p>
+              SOFT OPENING <br />SPECIAL HOURS 12PM - 8PM<br />
               Mon–Thu 11am–9pm<br />
               Fri–Sat 11am–10pm<br />
               Sun 12pm–8pm
