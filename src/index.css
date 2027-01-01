@@ -1154,5 +1154,14 @@ a {
   .hero-photo { max-height: 150px; }
   .section { padding: 60px 0; }
   .menu-item-photo .cam { font-size: 1.2rem; }
-  /* .menu-group.md .menu-item-photo { flex: 0 0 90px; } */
+}
+
+@media (max-width: 440px) {
+  .menu-group.md .menu-item-photo { flex: 0 0 90px; }
+}
+
+@media (max-width: 400px) {
+  .menu-group.md .menu-item-photo { flex: 0 0 70px; }
+  .menu-item-top h5 { font-size: 1rem; }
+  .menu-item-top .menu-pill { font-size: 0.4rem; }
 }

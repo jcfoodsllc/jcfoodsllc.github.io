@@ -54,7 +54,7 @@ export const mdMenu = [
     note: 'Combo option: add fries + Coke or iced tea.',
     items: [
       { name: 'Original Angus', pic: 'A安格斯牛肉堡.png' },
-      { name: 'Golden Angus', pic: 'A起司安格斯牛肉堡.png' },
+      { name: 'Golden Angus', pic: 'A起司安格斯牛肉堡.png', desc: 'with cheese' },
       { name: 'Smoky Bacon Angus', pic: 'A培根起司安格斯牛肉堡.png', pills: ['Highly Recommended'] },
       { name: 'Double Boss Angus', pic: 'A雙層起司安格斯牛肉堡.png' },
     ],
@@ -74,7 +74,7 @@ export const mdMenu = [
     group: 'Snacks & Sides',
     tag: 'sides',
     items: [
-      { name: 'Tteokbokki', pic: '辣炒年糕.png' },
+      { name: 'Tteokbokki', pic: '辣炒年糕.png', desc: 'spicy rice cakes' },
       { name: 'Kimchi Fried Rice', pic: '泡菜炒飯.png', pills: ['Highly Recommended'] },
       { name: "Samyang's Spicy Noodle", pic: '辣雞麵.png', pills: ['Highly Recommended'] },
       { name: 'Chicken Pancake Roll', pic: '炸雞捲.png' },
