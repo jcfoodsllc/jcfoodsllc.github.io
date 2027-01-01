@@ -604,6 +604,7 @@ a {
 }
 
 .menu-group.md .menu-item-photo { flex: 0 0 130px; }
+.menu-group.md .menu-item-photo-container { flex: 0 0 130px; }
 
 .menu-item-photo .cam { font-size: 1.5rem; }
 
