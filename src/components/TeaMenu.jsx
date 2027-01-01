@@ -18,6 +18,10 @@ export default function TeaMenu() {
             </p>
             {viviMenu.map((g) => <MenuGroup key={g.group} group={g} />)}
           </div>
+          <p className="menu-note">
+            *Images are enlarged to show texture and detail. Do not use as reference for comparison between items.
+          </p>
+          <br/>
 
           <p className="menu-back">
             <a href="/">← Back to the main page</a>

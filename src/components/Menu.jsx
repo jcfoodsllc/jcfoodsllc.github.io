@@ -22,20 +22,19 @@ export default function Menu() {
 
         {/* ----- real menu photos from the folder assets — tap for the full breakdown ----- */}
         <div className="menu-photos">
-          <figure className="menu-photo-link">
-            <a href="/chicken" onClick={goTo('/chicken')} aria-label="See the full MD Fried Chicken menu">
-              <img src="./assets/md_menu.jpg" alt="Menu board page 1" loading="lazy" />
-              <span className="menu-photo-go">See Menu Breakdown→</span>
-            </a>
-            <figcaption>MD Chicken Official Menu</figcaption>
-          </figure>
-          <figure className="menu-photo-link">
-            <a href="/tea" onClick={goTo('/tea')} aria-label="See the full Vivi Bubble Tea menu">
-              <img src="./assets/vivi_menu.jpg" alt="Menu board page 2" loading="lazy" />
-              <span className="menu-photo-go">See Menu Breakdown→</span>
-            </a>
-            <figcaption>Vivi Bubble Tea Official Menu</figcaption>
-          </figure>
+          <a href="/chicken" onClick={goTo('/chicken')} aria-label="See the full MD Fried Chicken menu">
+            <figure className="menu-photo-link">
+              <img src="./assets/md_menu.jpg" alt="Chicken Menu" loading="lazy" />
+              <figcaption>See The Food Menu →</figcaption>
+            </figure>
+          </a>
+
+          <a href="/tea" onClick={goTo('/tea')} aria-label="See the full Vivi Bubble Tea menu">
+            <figure className="menu-photo-link">
+              <img src="./assets/vivi_menu.jpg" alt="Tea Menu" loading="lazy" />
+              <figcaption>See The Drink Menu →</figcaption>
+            </figure>
+          </a>
         </div>
 
         <p className="menu-note">

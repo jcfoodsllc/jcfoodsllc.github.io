@@ -6,7 +6,7 @@ const showPhotoOrPlaceholder= ( item, md ) => {
       {
         isPhotoAvailable ? 
         <span className="menu-item-photo">
-          <img src={`./assets/${path}/${item.pic}`} alt="Product photo" />
+          <img src={`./assets/${path}/${item.pic}`} alt="Product photo" loading="lazy"/>
         </span>
         :
         <span
